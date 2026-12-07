@@ -6,7 +6,7 @@
 
 ## Live Demo & Screenshots
 
-- **Live Deployment:** `https://your-tripsplit-app.vercel.app` *(Replace with your Vercel deployment URL)*
+- **Live Deployment:** [https://tripsplit-inky-seven.vercel.app](https://tripsplit-inky-seven.vercel.app)
 - **Demo Account / Quick Start:** Sign in and click **Try Demo Trip** on the dashboard to launch a pre-populated 5-stop *Rajasthan Road Trip* with 4 travelers (including a late joiner) and 5 realistic expenses.
 
 ### Screenshots
